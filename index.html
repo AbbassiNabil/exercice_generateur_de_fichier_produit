@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generateur de fichier produit</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <main>
+
+        <form>
+
+            <h1>Generateur de fichier produits</h1>
+            
+            <fieldset>
+                
+                <div class="text">
+                    
+                    <label for="prenom">Nom du produit</label>
+                    <input type="text" placeholder=" Nom du produit" id="nom">
+                </div>
+          
+                <div class="text">
+                    <label for="nom">Prix (€)</label>
+                    <input type="text" placeholder=" Prix (€)" id="prix">
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <label for="categorie">Categorie</label>
+                <select name="categorie" id="categorie">
+                    <option value="">Electronique 📱</option>
+                    <option value="">Vetement 🧥</option>
+                    <option value="">alimentation 🍎</option>
+                </select>   
+            </fieldset>
+
+            <fieldset>
+                <label for="categorie">Description courte</label>
+                <textarea name="message" id="description"></textarea>
+            </fieldset>
+
+            <fieldset id="ajouter">
+                <input type="submit" id="ajouter"  value="Ajouter au catalogue">
+            </fieldset>
+
+        </form>
+
+        <section>
+            <h2>Mon catalogue</h2>
+        </section>
+
+    </main>
+</body>
+</html>
